@@ -6,8 +6,10 @@ lightBtn.addEventListener("click", function(event){
 
     if(lightMode.style.backgroundColor == "yellow"){
         lightMode.style.backgroundColor = "#555";
+        lightBtn.textContent = "Turn On"
     }else{
         lightMode.style.backgroundColor = "yellow";
+        lightBtn.textContent = "Turn Off"
     }
     
 });
