@@ -1,0 +1,40 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.practiceForm{
+    display: grid;
+    align-content: start;
+    justify-self: center;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 500px;
+    height: 400px;
+    padding: 15px;
+}
+
+
+.formCode label {
+    display: block;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.formCode input {
+    width: 95%;
+    font-weight: bold;
+}
+
+.fnameForm input{
+    height: 50px;
+}
+
+.submitBtn{
+    background-color: rgb(124, 124, 236);
+    width: 485px;
+    height: 50px;
+    font-size: 20px;
+}
